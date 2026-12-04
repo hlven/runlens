@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+tests/tmp_runlens_*/
+
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.csv
+*.log
+*.jsonl
+!/examples/
+!/examples/success.jsonl
+!/examples/session-limit.jsonl
